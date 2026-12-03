@@ -1,13 +1,12 @@
 # Callin.io for AI agents
 
-**Give your AI agent a real phone line.** Callin.io places phone calls with an AI voice agent and returns what happened: status, summary and transcript. Calls in Italian, Spanish, Portuguese, English, French, German, Dutch and Hindi, GDPR compliant, and every call discloses that it is an AI.
+**Give your AI agent a real phone line.** Callin.io places phone calls with an AI voice agent and returns what happened: status, summary and transcript. Calls in more than 70 languages, including Italian, Spanish, Portuguese, English, French and German, GDPR compliant, and every call discloses that it is an AI.
 
 | Use it from | How |
 |---|---|
 | Claude, ChatGPT, Cursor, VS Code, OpenAI Agents SDK | MCP server `https://claude-mcp.callin.io/mcp` (OAuth) — registry name `io.callin/callin` |
 | Python | `pip install callin` |
 | LangChain | `pip install "callin[langchain]"` → `from callin.langchain import get_callin_tools` |
-| CrewAI | `pip install "callin[crewai]"` → `from callin.crewai import CallinPlaceCallTool` |
 | Node.js | `npm i callin-sdk` |
 | OpenClaw / Claude skills | [`skills/callin-phone/SKILL.md`](skills/callin-phone/SKILL.md) |
 | n8n | community node `n8n-nodes-callin` |
@@ -49,6 +48,6 @@ console.log(await callin.waitForCall(campaignId));
 Call only when your user asks you to, and only numbers they give you or public business numbers. No unsolicited marketing, no emergency numbers, no payment card data over the phone. The agent always states that it is an AI.
 
 ## Pricing
-$0.16 per minute, all inclusive (telephony, language model and voice), no monthly fee. See [callin.io/pricing](https://callin.io/pricing).
+Inbound calls cost 0.10 per minute and outbound calls cost 0.16 per minute (USD, EUR or GBP), with no monthly fee. The rate includes telephony, language model and voice; contacts are unlimited. An Advanced plan with 3,600 minutes per month is also available. See [callin.io/pricing](https://callin.io/pricing).
 
 MIT licensed. © Replacing Humans LLC — Callin.io.

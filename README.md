@@ -1,13 +1,12 @@
 # Callin.io for AI agents
 
-**Give your AI agent a real phone line.** Callin.io places phone calls with an AI voice agent and returns what happened: status, summary and transcript. Calls in Italian, Spanish, Portuguese, English, French, German, Dutch and Hindi, GDPR compliant, and every call discloses that it is an AI.
+**Give your AI agent a real phone line.** Callin.io places phone calls with an AI voice agent and returns what happened: status, summary and transcript. Calls in more than 70 languages, including Italian, Spanish, Portuguese, English, French and German, GDPR compliant, and every call discloses that it is an AI.
 
 | Use it from | How |
 |---|---|
 | Claude, ChatGPT, Cursor, VS Code, OpenAI Agents SDK | MCP server `https://claude-mcp.callin.io/mcp` (OAuth) — registry name `io.callin/callin` |
 | Python | `pip install callin` |
 | LangChain | `pip install langchain-callin` → `from langchain_callin import CallinToolkit` (or `callin[langchain]`) |
-| CrewAI | `pip install "callin[crewai]"` → `from callin.crewai import CallinPlaceCallTool` |
 | Node.js | `npm i callin-sdk` |
 | OpenClaw / Claude skills | [`skills/callin-phone/SKILL.md`](skills/callin-phone/SKILL.md) |
 | n8n | community node `n8n-nodes-callin` |
@@ -16,7 +15,7 @@
 
 ## Get your API key
 
-Placing a call requires a Callin.io account, an API key, an outbound voice agent with a phone number, and available minutes (new accounts start with 30 free minutes).
+Placing a call requires a Callin.io account, an API key, an outbound voice agent with a phone number, and available minutes (new accounts start with 60 free minutes).
 
 1. Create an account at [app.callin.io/signup](https://app.callin.io/signup).
 2. Sign in at [app.callin.io](https://app.callin.io). Click your name at the bottom of the left sidebar to open **Profile**, then open the **API Keys** tab. If it says "No API key found", click **Regenerate Key** and copy the key. Regenerating immediately invalidates the previous key. Details: [API reference](https://support.callin.io/api-reference/introduction).
@@ -70,6 +69,6 @@ console.log(await callin.waitForCall(campaignId));
 Call only when your user asks you to, and only numbers they give you or public business numbers. No unsolicited marketing, no emergency numbers, no payment card data over the phone. The agent always states that it is an AI.
 
 ## Pricing
-$0.16 per minute, all inclusive (telephony, language model and voice), no monthly fee. See [callin.io/pricing](https://callin.io/pricing).
+Inbound calls cost 0.10 per minute and outbound calls cost 0.16 per minute (USD, EUR or GBP), with no monthly fee. The rate includes telephony, language model and voice; contacts are unlimited. An Advanced plan with 3,600 minutes per month is also available. See [callin.io/pricing](https://callin.io/pricing).
 
 MIT licensed. © Replacing Humans LLC — Callin.io.
