@@ -12,6 +12,7 @@
 | Python | `pip install callin` |
 | LangChain | `pip install langchain-callin` → `from langchain_callin import CallinToolkit` (or `callin[langchain]`) |
 | Node.js | `npm i callin-sdk` |
+| Command line | `npx callin-sdk call --to +390111234567 --objective "..." --wait` |
 | OpenClaw / Claude skills | [`skills/callin-phone/SKILL.md`](skills/callin-phone/SKILL.md) |
 | n8n | community node `n8n-nodes-callin` |
 | REST | [API reference](https://support.callin.io/api-reference/introduction) · [OpenAPI](https://support.callin.io/openapi.json) |
@@ -80,6 +81,17 @@ import { Callin } from "callin-sdk";
 const callin = new Callin(); // env: CALLIN_API_KEY, CALLIN_AGENT_ID
 const { campaignId } = await callin.placeCall({ to: "+34911234567", objective: "Ask for the first free appointment next week", language: "es" });
 console.log(await callin.waitForCall(campaignId));
+```
+
+## Command line
+
+The Node package installs a `callin` command. Output is JSON, so scripts and AI agents can read it.
+
+```bash
+export CALLIN_API_KEY=...   CALLIN_AGENT_ID=...
+npx callin-sdk agents                       # list voice agents
+npx callin-sdk call --to +34911234567 --objective "Ask for the first free appointment next week" --language es --wait
+npx callin-sdk status <campaignId>          # status, summary and transcript
 ```
 
 ## How it works

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "callin",
+  "version": "0.1.0",
+  "description": "Place real phone calls with Callin.io AI voice agents and read call summaries and transcripts.",
+  "author": {
+    "name": "Callin.io",
+    "email": "hello@callin.io",
+    "url": "https://callin.io"
+  },
+  "homepage": "https://callin.io",
+  "repository": "https://github.com/Callin-io/callin-agents",
+  "license": "MIT",
+  "keywords": [
+    "phone calls",
+    "voice ai",
+    "telephony",
+    "mcp"
+  ]
+}
